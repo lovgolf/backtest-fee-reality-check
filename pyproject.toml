@@ -1,0 +1,18 @@
+[project]
+name = "backtest-fee-reality-check"
+version = "0.1.0"
+description = "Show how fees and slippage turn a winning backtest into a loser: gross vs net, break-even cost"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+fee-reality = "fee_reality.cli:main"
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["fee_reality"]
