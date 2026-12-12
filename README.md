@@ -2,6 +2,8 @@
 
 # backtest-fee-reality-check
 
+[![tests](https://github.com/lovgolf/backtest-fee-reality-check/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/lovgolf/backtest-fee-reality-check/actions/workflows/tests.yml) ![license: MIT](https://img.shields.io/badge/license-MIT-blue.svg)
+
 Many "winning" strategies only win before costs. This tool puts fees and slippage back in and shows:
 
 - gross vs net total return
